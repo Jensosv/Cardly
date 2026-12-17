@@ -1,0 +1,65 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Rounded square background with warm fintech gradient -->
+    <path android:pathData="M24,0L84,0A24,24 0,0 1,108 24L108,84A24,24 0,0 1,84 108L24,108A24,24 0,0 1,0 84L0,24A24,24 0,0 1,24 0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108"
+                android:type="linear">
+                <item android:color="#FFFD5209" android:offset="0" />
+                <item android:color="#FFFF8F00" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized card body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.96"
+        android:pathData="M26,34L82,34A8,8 0,0 1,90 42L90,66A8,8 0,0 1,82 74L26,74A8,8 0,0 1,18 66L18,42A8,8 0,0 1,26 34z" />
+
+    <!-- Card chip -->
+    <path
+        android:fillColor="#FFFF8F00"
+        android:pathData="M28,44L38,44A3,3 0,0 1,41 47L41,53A3,3 0,0 1,38 56L28,56A3,3 0,0 1,25 53L25,47A3,3 0,0 1,28 44z" />
+
+    <!-- Abstract overlapping circles -->
+    <path
+        android:fillColor="#FFEB001B"
+        android:fillAlpha="0.88"
+        android:pathData="M67,59m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <path
+        android:fillColor="#FFF79E1B"
+        android:fillAlpha="0.88"
+        android:pathData="M75,59m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+
+    <!-- Minimal scan corner brackets -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M14,28L14,22Q14,16 20,16L26,16" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M94,28L94,22Q94,16 88,16L82,16" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M14,80L14,86Q14,92 20,92L26,92" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M94,80L94,86Q94,92 88,92L82,92" />
+</vector>
